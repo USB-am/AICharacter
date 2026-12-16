@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Companion</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <img class="avatar" src="/static/assets/avatars/placeholder.svg" alt="Аватар персонажа">
+      <div>
+        <h1>Живой собеседник</h1>
+        <p id="connection-status" class="connection-status">Подключение...</p>
+        <span class="mood-indicator" title="Настроение"></span>
+      </div>
+    </header>
+    <section id="chat" class="chat-area" aria-live="polite"></section>
+    <form id="message-form" class="input-bar">
+      <input id="message-input" name="message" autocomplete="off" placeholder="Напишите сообщение" disabled>
+      <button type="submit" disabled>Отправить</button>
+    </form>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

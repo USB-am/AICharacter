@@ -1,0 +1,9 @@
+- name: "memory_recall_cat"
+  setup:
+    - role: user
+      content: "У меня есть кот Барсик, он рыжий"
+  trigger:
+    - role: user
+      content: "Как зовут мой кот?"
+  expect_contains: ["Барсик", "рыжий"]
+  min_similarity: 0.8
